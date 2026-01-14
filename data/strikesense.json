@@ -1,0 +1,328 @@
+{
+  "predictions": [
+    {
+      "fighter1": "Conor McGregor",
+      "fighter2": "Dustin Poirier",
+      "predicted_winner": "Dustin Poirier",
+      "confidence": 0.6482483847607163,
+      "fighter1_prob": 0.35175161523928367,
+      "fighter2_prob": 0.6482483847607163,
+      "model_votes": {
+        "LogisticRegression": 0.4370553244394646,
+        "GradientBoosting": 0.3925744094736412,
+        "LightGBM": 0.31903330554435955,
+        "XGBoost": 0.32051825523376465,
+        "RandomForest": 0.2895767815051883
+      },
+      "id": 1,
+      "created_at": "2025-12-26T10:53:19.140971"
+    },
+    {
+      "fighter1": "Collin Huckbody",
+      "fighter2": "Robert Drysdale",
+      "predicted_winner": "Collin Huckbody",
+      "confidence": 0.5737655629397143,
+      "fighter1_prob": 0.5737655629397143,
+      "fighter2_prob": 0.42623443706028574,
+      "model_votes": {
+        "LogisticRegression": 0.7145551959032529,
+        "GradientBoosting": 0.5699812167010416,
+        "LightGBM": 0.50762358059532,
+        "XGBoost": 0.49253037571907043,
+        "RandomForest": 0.5841374457798867
+      },
+      "id": 2,
+      "created_at": "2025-12-26T12:41:45.352791"
+    },
+    {
+      "fighter1": "Sean McCorkle",
+      "fighter2": "Alex Schoenauer",
+      "predicted_winner": "Sean McCorkle",
+      "confidence": 0.688948400469678,
+      "fighter1_prob": 0.688948400469678,
+      "fighter2_prob": 0.311051599530322,
+      "model_votes": {
+        "LogisticRegression": 0.6297360631971142,
+        "GradientBoosting": 0.7045003510429441,
+        "LightGBM": 0.8351611317159485,
+        "XGBoost": 0.6747539043426514,
+        "RandomForest": 0.6005905520497322
+      },
+      "id": 3,
+      "created_at": "2025-12-26T12:42:08.134359"
+    },
+    {
+      "fighter1": "Conor McGregor",
+      "fighter2": "Khabib Nurmagomedov",
+      "predicted_winner": "Khabib Nurmagomedov",
+      "confidence": 0.6863318820645965,
+      "fighter1_prob": 0.31366811793540345,
+      "fighter2_prob": 0.6863318820645965,
+      "model_votes": {
+        "LogisticRegression": 0.3113506978528648,
+        "GradientBoosting": 0.42428281788179006,
+        "LightGBM": 0.1704573429018265,
+        "XGBoost": 0.29178354144096375,
+        "RandomForest": 0.3704661895995723
+      },
+      "id": 4,
+      "created_at": "2025-12-26T12:50:53.035626"
+    },
+    {
+      "fighter1": "Khabib Nurmagomedov",
+      "fighter2": "Dustin Poirier",
+      "predicted_winner": "Khabib Nurmagomedov",
+      "confidence": 0.5079808731642375,
+      "fighter1_prob": 0.5079808731642375,
+      "fighter2_prob": 0.49201912683576254,
+      "model_votes": {
+        "LogisticRegression": 0.6797901474870532,
+        "GradientBoosting": 0.3870257331379276,
+        "LightGBM": 0.3960005755333631,
+        "XGBoost": 0.5218425989151001,
+        "RandomForest": 0.5552453107477431
+      },
+      "id": 5,
+      "created_at": "2025-12-26T12:54:15.238558"
+    },
+    {
+      "fighter1": "Dustin Poirier",
+      "fighter2": "Conor McGregor",
+      "predicted_winner": "Dustin Poirier",
+      "confidence": 0.5626172785716568,
+      "fighter1_prob": 0.5626172785716568,
+      "fighter2_prob": 0.4373827214283432,
+      "model_votes": {
+        "LogisticRegression": 0.6667910459368578,
+        "GradientBoosting": 0.5596059346788012,
+        "LightGBM": 0.545646934218611,
+        "XGBoost": 0.47713565826416016,
+        "RandomForest": 0.5639068197598542
+      },
+      "id": 6,
+      "created_at": "2025-12-26T12:58:02.998337"
+    },
+    {
+      "fighter1": "Conor Mcgregor",
+      "fighter2": "Justin Burlinson",
+      "predicted_winner": "Conor Mcgregor",
+      "confidence": 0.6087384112042178,
+      "fighter1_prob": 0.6087384112042178,
+      "fighter2_prob": 0.3912615887957822,
+      "model_votes": {
+        "LogisticRegression": 0.413585364615197,
+        "GradientBoosting": 0.6480633185213016,
+        "LightGBM": 0.6761042998660802,
+        "XGBoost": 0.7037479877471924,
+        "RandomForest": 0.6021910852713177
+      },
+      "id": 7,
+      "created_at": "2025-12-27T11:23:04.620824"
+    },
+    {
+      "fighter1": "Wayne Cole",
+      "fighter2": "Robert Drysdale",
+      "predicted_winner": "Robert Drysdale",
+      "confidence": 0.7528663639360884,
+      "fighter1_prob": 0.2471336360639116,
+      "fighter2_prob": 0.7528663639360884,
+      "model_votes": {
+        "LogisticRegression": 0.03353855754010901,
+        "GradientBoosting": 0.22229541429412147,
+        "LightGBM": 0.23166794631154855,
+        "XGBoost": 0.24522247910499573,
+        "RandomForest": 0.5029437830687831
+      },
+      "id": 8,
+      "created_at": "2025-12-27T11:31:34.623790"
+    },
+    {
+      "fighter1": "Sean McCorkle",
+      "fighter2": "Alex Schoenauer",
+      "predicted_winner": "Sean McCorkle",
+      "confidence": 0.6889484004696781,
+      "fighter1_prob": 0.6889484004696781,
+      "fighter2_prob": 0.3110515995303219,
+      "model_votes": {
+        "LogisticRegression": 0.6297360631971142,
+        "GradientBoosting": 0.7045003510429441,
+        "LightGBM": 0.8351611317159485,
+        "XGBoost": 0.6747539043426514,
+        "RandomForest": 0.6005905520497323
+      },
+      "id": 9,
+      "created_at": "2025-12-27T12:52:44.342598"
+    },
+    {
+      "fighter1": "Federico Lopez",
+      "fighter2": "Stephen Palling",
+      "predicted_winner": "Stephen Palling",
+      "confidence": 0.5190524861700363,
+      "fighter1_prob": 0.48094751382996365,
+      "fighter2_prob": 0.5190524861700363,
+      "model_votes": {
+        "LogisticRegression": 0.4546110381690426,
+        "GradientBoosting": 0.5143825567277113,
+        "LightGBM": 0.2895478775472031,
+        "XGBoost": 0.5852041840553284,
+        "RandomForest": 0.560991912650533
+      },
+      "id": 10,
+      "created_at": "2025-12-27T13:10:07.651626"
+    },
+    {
+      "fighter1": "Alexander Shlemenko",
+      "fighter2": "Mikhail Iloukhine",
+      "predicted_winner": "Alexander Shlemenko",
+      "confidence": 0.7440214767455217,
+      "fighter1_prob": 0.7440214767455217,
+      "fighter2_prob": 0.25597852325447834,
+      "model_votes": {
+        "LogisticRegression": 0.8433408392971903,
+        "GradientBoosting": 0.7118966679162293,
+        "LightGBM": 0.7833866003080117,
+        "XGBoost": 0.8140538930892944,
+        "RandomForest": 0.5674293831168831
+      },
+      "id": 11,
+      "created_at": "2025-12-27T13:26:05.907933"
+    },
+    {
+      "fighter1": "Conor McGregor",
+      "fighter2": "Khabib Nurmagomedov",
+      "predicted_winner": "Khabib Nurmagomedov",
+      "confidence": 0.6863318820645965,
+      "fighter1_prob": 0.31366811793540345,
+      "fighter2_prob": 0.6863318820645965,
+      "model_votes": {
+        "LogisticRegression": 0.3113506978528648,
+        "GradientBoosting": 0.42428281788179006,
+        "LightGBM": 0.1704573429018265,
+        "XGBoost": 0.29178354144096375,
+        "RandomForest": 0.3704661895995723
+      },
+      "id": 12,
+      "created_at": "2025-12-28T21:06:55.835819"
+    },
+    {
+      "fighter1": "Conor McGregor",
+      "fighter2": "Justin Gaethje",
+      "predicted_winner": "Justin Gaethje",
+      "confidence": 0.5798380431940033,
+      "fighter1_prob": 0.4201619568059966,
+      "fighter2_prob": 0.5798380431940033,
+      "model_votes": {
+        "LogisticRegression": 0.5908460938271721,
+        "GradientBoosting": 0.4431532934714608,
+        "LightGBM": 0.2776967839186162,
+        "XGBoost": 0.37525591254234314,
+        "RandomForest": 0.4138577002703908
+      },
+      "id": 13,
+      "created_at": "2025-12-28T21:07:39.147794"
+    },
+    {
+      "fighter1": "Jon Jones",
+      "fighter2": "Tom Aspinall",
+      "predicted_winner": "Tom Aspinall",
+      "confidence": 0.6229231804829104,
+      "fighter1_prob": 0.3770768195170896,
+      "fighter2_prob": 0.6229231804829104,
+      "model_votes": {
+        "LogisticRegression": 0.47708620832239046,
+        "GradientBoosting": 0.24364381748858452,
+        "LightGBM": 0.3601904466343769,
+        "XGBoost": 0.35977354645729065,
+        "RandomForest": 0.44469007868280536
+      },
+      "id": 14,
+      "created_at": "2025-12-28T21:08:59.155737"
+    },
+    {
+      "fighter1": "Aaron Ely",
+      "fighter2": "Alex Pereira",
+      "predicted_winner": "Aaron Ely",
+      "confidence": 0.6134211880508862,
+      "fighter1_prob": 0.6134211880508862,
+      "fighter2_prob": 0.3865788119491138,
+      "model_votes": {
+        "LogisticRegression": 0.5312108479466033,
+        "GradientBoosting": 0.7433728451422393,
+        "LightGBM": 0.6546518905099525,
+        "XGBoost": 0.640643298625946,
+        "RandomForest": 0.4972270580296896
+      },
+      "id": 15,
+      "created_at": "2025-12-28T21:10:28.873217"
+    },
+    {
+      "fighter1": "Justin Gaethje",
+      "fighter2": "Khabib Nurmagomedov",
+      "predicted_winner": "Khabib Nurmagomedov",
+      "confidence": 0.5546989745895372,
+      "fighter1_prob": 0.4453010254104628,
+      "fighter2_prob": 0.5546989745895372,
+      "model_votes": {
+        "LogisticRegression": 0.27390243854530233,
+        "GradientBoosting": 0.4375599148533525,
+        "LightGBM": 0.4738286534780448,
+        "XGBoost": 0.5176498293876648,
+        "RandomForest": 0.5235642907879495
+      },
+      "id": 16,
+      "created_at": "2025-12-29T11:13:52.088844"
+    },
+    {
+      "fighter1": "Khabib Nurmagomedov",
+      "fighter2": "Alex Schoenauer",
+      "predicted_winner": "Khabib Nurmagomedov",
+      "confidence": 0.7494243232828862,
+      "fighter1_prob": 0.7494243232828862,
+      "fighter2_prob": 0.2505756767171138,
+      "model_votes": {
+        "LogisticRegression": 0.8053699584839682,
+        "GradientBoosting": 0.487640876251409,
+        "LightGBM": 0.9568758557442911,
+        "XGBoost": 0.860194206237793,
+        "RandomForest": 0.6370407196969697
+      },
+      "id": 17,
+      "created_at": "2025-12-29T11:42:54.845576"
+    },
+    {
+      "fighter1": "Conor McGregor",
+      "fighter2": "Khabib Nurmagomedov",
+      "predicted_winner": "Khabib Nurmagomedov",
+      "confidence": 0.6863318820645965,
+      "fighter1_prob": 0.31366811793540345,
+      "fighter2_prob": 0.6863318820645965,
+      "model_votes": {
+        "LogisticRegression": 0.3113506978528648,
+        "GradientBoosting": 0.42428281788179006,
+        "LightGBM": 0.1704573429018265,
+        "XGBoost": 0.29178354144096375,
+        "RandomForest": 0.3704661895995722
+      },
+      "id": 18,
+      "created_at": "2025-12-29T15:25:34.368604"
+    },
+    {
+      "fighter1": "Conor McGregor",
+      "fighter2": "Michael Chandler",
+      "predicted_winner": "Michael Chandler",
+      "confidence": 0.5456729868009015,
+      "fighter1_prob": 0.4543270131990985,
+      "fighter2_prob": 0.5456729868009015,
+      "model_votes": {
+        "LogisticRegression": 0.5312358803257551,
+        "GradientBoosting": 0.43896748253601,
+        "LightGBM": 0.4385817812399214,
+        "XGBoost": 0.4327417016029358,
+        "RandomForest": 0.43010822029087015
+      },
+      "id": 19,
+      "created_at": "2025-12-29T15:39:19.979478"
+    }
+  ],
+  "fighters": []
+}
